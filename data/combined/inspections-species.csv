@@ -10680,6 +10680,8 @@ d100727047e70f39,33,Canis lupus familiaris,DOG ADULT
 d100727047e70f39,16,Canis lupus familiaris,DOG PUPPY
 650e667187b4ed6a,39,Canis lupus familiaris,DOG ADULT
 650e667187b4ed6a,10,Canis lupus familiaris,DOG PUPPY
+87a7cb2ef269c799,66,Macaca fascicularis,CRAB-EATING MACAQUE / CYNOMOLGUS MONKEY
+87a7cb2ef269c799,125,Mustela putorius furo,DOMESTIC FERRET
 ef0ff90ecc41eedc,48,Macaca fascicularis,CRAB-EATING MACAQUE / CYNOMOLGUS MONKEY
 ef0ff90ecc41eedc,106,Mustela putorius furo,DOMESTIC FERRET
 783f414661dfbc47,117,Mustela putorius furo,DOMESTIC FERRET
@@ -10748,6 +10750,7 @@ e9bd049ceecf3751,4,Canis lupus familiaris,DOG ADULT
 e9bd049ceecf3751,20,Mesocricetus brandti,GOLDEN HAMSTER
 e9bd049ceecf3751,86,Muscardinus avellanarius,HAZEL DORMOUSE
 e9bd049ceecf3751,45,Oryctolagus cuniculus,EUROPEAN RABBIT
+93029e5120e61d95,117,Mustela putorius furo,DOMESTIC FERRET
 0641c5db444a558a,100,Mustela putorius furo,DOMESTIC FERRET
 eccc830fb764e80f,117,Mustela putorius furo,DOMESTIC FERRET
 58814f8ca2824caa,22,Canis lupus familiaris,DOG ADULT
@@ -23550,6 +23553,8 @@ eb9a2dfd3009a99e,0,Camelus dromedarius,DROMEDARY CAMEL
 88419b052dc9f3f6,40,Oryctolagus cuniculus,EUROPEAN RABBIT
 88419b052dc9f3f6,34,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 88419b052dc9f3f6,14,Sus domestica,DOMESTIC PIG
+795237df16a74daf,27,Capra hircus,DOMESTIC GOAT
+795237df16a74daf,10,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 206654bf61f99c3f,27,Capra hircus,DOMESTIC GOAT
 206654bf61f99c3f,10,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 206654bf61f99c3f,0,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
@@ -53130,6 +53135,8 @@ caa8dfe47d6f9208,1,Megascops asio,EASTERN SCREECH-OWL
 caa8dfe47d6f9208,1,Bubo virginianus,GREAT HORNED OWL
 caa8dfe47d6f9208,1,Strix varia,BARRED OWL
 caa8dfe47d6f9208,1,Buteo jamaicensis,RED-TAILED HAWK
+b4073fa3983bff4a,6,Canis familiaris,DOG ADULT
+b4073fa3983bff4a,1,Canis familiaris,DOG PUPPY
 c747336f8a2f2be3,6,Canis familiaris,DOG ADULT
 f30c678984c76e3e,6,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
 f30c678984c76e3e,2,Dromaius novaehollandiae,EMU
@@ -53284,6 +53291,15 @@ b7c4c0c23c7917c5,1,Coragyps atratus,BLACK VULTURE / MEXICAN VULTURE
 b7c4c0c23c7917c5,1,Tyto alba,BARN OWL / WESTERN BARN OWL / AMERICAN BARN OWL /
 b7c4c0c23c7917c5,1,Bubo virginianus,GREAT HORNED OWL
 b7c4c0c23c7917c5,1,Buteo jamaicensis,RED-TAILED HAWK
+d101e53d360f7334,5,Vulpes vulpes,RED FOX (INCLUDES SILVER FOX & CROSS FOX)
+d101e53d360f7334,1,Taxidea taxus,AMERICAN BADGER
+d101e53d360f7334,2,Canis latrans,COYOTE
+d101e53d360f7334,1,Camelus bactrianus,BACTRIAN CAMEL
+d101e53d360f7334,1,Camelus dromedarius,DROMEDARY CAMEL
+d101e53d360f7334,1,Panthera onca,JAGUAR
+d101e53d360f7334,1,Panthera leo,LION
+d101e53d360f7334,3,Ursus americanus,NORTH AMERICAN BLACK BEAR
+d101e53d360f7334,5,Lynx rufus,BOBCAT
 f74d82e6b1bcf772,5,Mustela putorius furo,DOMESTIC FERRET
 f74d82e6b1bcf772,2,Cynomys ludovicianus,BLACK-TAILED PRAIRIE DOG
 f74d82e6b1bcf772,1,Octodon degus,DEGU
@@ -53332,8 +53348,46 @@ c4e359e98efab3ca,9,Canis familiaris,DOG ADULT
 5cfa76fa1b20deb2,2,Chrysolophus pictus,GOLDEN PHEASANT
 5cfa76fa1b20deb2,12,Lophophorus impejanus,HIMALAYAN MONAL
 5cfa76fa1b20deb2,2,Tragopan temminckii,TEMMINCK'S TRAGOPAN
+9dc3df08e81db24b,10,Canis familiaris,DOG ADULT
+9dc3df08e81db24b,2,Canis familiaris,DOG PUPPY
 189c64b1c07d96b6,9,Canis familiaris,DOG ADULT
 189c64b1c07d96b6,7,Canis familiaris,DOG PUPPY
+2e4f60bb543750e9,11,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
+2e4f60bb543750e9,2,Taurotragus oryx,COMMON ELAND
+2e4f60bb543750e9,6,Struthio camelus,COMMON OSTRICH
+2e4f60bb543750e9,2,Lama glama,LLAMA
+2e4f60bb543750e9,11,Lama pacos,ALPACA
+2e4f60bb543750e9,18,Elaphurus davidianus,PERE DAVID'S DEER
+2e4f60bb543750e9,32,Dama dama,FALLOW DEER
+2e4f60bb543750e9,18,Dromaius novaehollandiae,EMU
+2e4f60bb543750e9,18,Anser anser domesticus,DOMESTIC GOOSE
+2e4f60bb543750e9,1,Anas platyrhynchos,MALLARD
+2e4f60bb543750e9,1,Giraffa camelopardalis,GIRAFFE
+2e4f60bb543750e9,5,Camelus bactrianus,BACTRIAN CAMEL
+2e4f60bb543750e9,5,Bison bison,AMERICAN BISON
+2e4f60bb543750e9,9,Boselaphus tragocamelus,NILGAI
+2e4f60bb543750e9,4,Oryx dammah,SCIMITAR-HORNED ORYX
+2e4f60bb543750e9,2,Bos taurus,CATTLE / COW / OX
+2e4f60bb543750e9,2,Hystrix cristata,AFRICAN CRESTED PORCUPINE
+2e4f60bb543750e9,1,Bos indicus,ZEBU
+2e4f60bb543750e9,3,Lemur catta,RING-TAILED LEMUR
+2e4f60bb543750e9,17,Capra hircus,DOMESTIC GOAT
+2e4f60bb543750e9,1,Hydrochaeris hydrochaeris,CAPYBARA
+2e4f60bb543750e9,2,Cygnus olor,MUTE SWAN
+2e4f60bb543750e9,4,Osphranter rufus,RED KANGAROO
+2e4f60bb543750e9,5,Muntiacus reevesi,REEVE'S MUNTJAC
+2e4f60bb543750e9,2,Notamacropus rufogriseus,BENNETT'S WALLABY / RED-NECKED WALLABY
+2e4f60bb543750e9,2,Dolichotis patagonum,PATAGONIAN CAVY / MARA
+2e4f60bb543750e9,6,Rhea americana,GREATER RHEA / AMERICAN RHEA
+2e4f60bb543750e9,1,Tapirus terrestris,SOUTH AMERICAN TAPIR
+2e4f60bb543750e9,4,Capra nubiana,NUBIAN IBEX
+2e4f60bb543750e9,13,Antilope cervicapra,BLACKBUCK
+2e4f60bb543750e9,20,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+2e4f60bb543750e9,2,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
+2e4f60bb543750e9,2,Atelerix albiventris,FOUR-TOED HEDGEHOG
+2e4f60bb543750e9,1,Choloepus didactylus,LINNAEUS'S TWO-TOED SLOTH
+2e4f60bb543750e9,3,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
+2e4f60bb543750e9,11,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 7a7abd0988f04dc3,11,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
 7a7abd0988f04dc3,2,Taurotragus oryx,COMMON ELAND
 7a7abd0988f04dc3,6,Struthio camelus,COMMON OSTRICH
@@ -54892,6 +54946,8 @@ b6181013b8068708,24,Canis familiaris,DOG ADULT
 eb69bce8dc89d836,16,Atelerix albiventris,FOUR-TOED HEDGEHOG
 eb69bce8dc89d836,3,Petaurus breviceps,SUGAR GLIDER
 fae36be681a9e84f,5,Atelerix albiventris,FOUR-TOED HEDGEHOG
+f52122c9b2b2feaf,246,Canis familiaris,DOG ADULT
+f52122c9b2b2feaf,112,Felis catus,CAT ADULT
 cdc0f8f59098cc22,249,Canis familiaris,DOG ADULT
 cdc0f8f59098cc22,100,Felis catus,CAT ADULT
 cc9875b7840afd31,2,Pteroglossus beauharnaisii,CURL-CRESTED ARACARI
@@ -63657,6 +63713,12 @@ b504d773a2b8730f,13,Canis familiaris,DOG PUPPY
 43aacef000456ab6,7,Canis familiaris,DOG PUPPY
 de13089d24bc12b2,1500,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
 9f0f356cbc7da27d,3000,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
+949ddcfd643d434d,2,Ara militaris,MILITARY MACAW
+949ddcfd643d434d,1,Cacatua moluccensis,SALMON-CRESTED COCKATOO / MOLUCCAN COCKATOO
+949ddcfd643d434d,2,Cacatua galerita,SULPHUR-CRESTED COCKATOO / GREATER SULPHUR-
+949ddcfd643d434d,1,Ara chloropterus,RED-AND-GREEN MACAW / GREEN-WINGED MACAW
+949ddcfd643d434d,1,Ara macao,SCARLET MACAW
+949ddcfd643d434d,2,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
 eb5a75dac314c705,2,Ara militaris,MILITARY MACAW
 eb5a75dac314c705,1,Cacatua moluccensis,SALMON-CRESTED COCKATOO / MOLUCCAN COCKATOO
 eb5a75dac314c705,2,Cacatua galerita,SULPHUR-CRESTED COCKATOO / GREATER SULPHUR-
@@ -75881,6 +75943,8 @@ b4c52a73483cbf48,2,Cebus albifrons,BROWN PALE-FRONTED CAPUCHIN
 b4c52a73483cbf48,1,Sapajus appella,BROWN CAPUCHIN / TUFTED CAPUCHIN
 5fe637fc9d202adb,1,Callithrix jacchus,COMMON MARMOSET
 5fe637fc9d202adb,2,Sapajus appella,BROWN CAPUCHIN / TUFTED CAPUCHIN
+49f06375e34ebc36,55,Canis familiaris,DOG ADULT
+49f06375e34ebc36,22,Canis familiaris,DOG PUPPY
 07e50c109590c80b,51,Canis familiaris,DOG ADULT
 07e50c109590c80b,32,Canis familiaris,DOG PUPPY
 27407bb5342e5428,45,Canis familiaris,DOG ADULT
@@ -80050,6 +80114,8 @@ ceb0c3b35634086d,8000,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAK
 0012eeb661daf572,10000,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
 31268631935d6da2,6,Canis familiaris,DOG ADULT
 67aaef124e9d9781,5,Canis familiaris,DOG ADULT
+c48c14980bf7b79e,11,Canis familiaris,DOG ADULT
+c48c14980bf7b79e,0,Canis familiaris,DOG PUPPY
 163b0562b98d35bc,11,Canis familiaris,DOG ADULT
 163b0562b98d35bc,13,Canis familiaris,DOG PUPPY
 74bdce677d614a14,11,Canis familiaris,DOG ADULT
@@ -89352,6 +89418,8 @@ ceaa21d7671d8188,9,Canis familiaris,DOG PUPPY
 7f029410cc766951,16,Canis familiaris,DOG PUPPY
 694265bc2a16e3c6,11,Canis lupus familiaris,DOG ADULT
 694265bc2a16e3c6,10,Canis lupus familiaris,DOG PUPPY
+5e741a38716208ca,23,Canis familiaris,DOG ADULT
+5e741a38716208ca,31,Canis familiaris,DOG PUPPY
 17f420ef1ace78d6,29,Canis familiaris,DOG ADULT
 17f420ef1ace78d6,28,Canis familiaris,DOG PUPPY
 66cd9a7eb01cca02,29,Canis familiaris,DOG ADULT
@@ -99995,6 +100063,10 @@ a4df9e65f007b73b,9,Canis familiaris,DOG PUPPY
 541fbeb3d081d875,11,Canis lupus familiaris,DOG ADULT
 49dd74c4abb07d0a,11,Canis lupus familiaris,DOG ADULT
 49dd74c4abb07d0a,22,Canis lupus familiaris,DOG PUPPY
+21d6530fb0d88c07,1,Didelphis virginiana,VIRGINIA OPOSSUM
+21d6530fb0d88c07,1,Buteo jamaicensis,RED-TAILED HAWK
+21d6530fb0d88c07,1,Tyto alba,BARN OWL / WESTERN BARN OWL / AMERICAN BARN OWL /
+21d6530fb0d88c07,4,Gallus gallus domesticus,DOMESTIC CHICKEN (INCLUDING ALL DOMESTIC BREEDS /
 04c9ad83ad84609f,1,Didelphis virginiana,VIRGINIA OPOSSUM
 04c9ad83ad84609f,1,Buteo jamaicensis,RED-TAILED HAWK
 04c9ad83ad84609f,1,Tyto alba,BARN OWL / WESTERN BARN OWL / AMERICAN BARN OWL /
@@ -127871,6 +127943,46 @@ bf945a10f4a29224,1234,Cavia porcellus,DOMESTIC GUINEA PIG
 ea2b2d6ba1aba7d6,75,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
 7c5dafa4c8bbcd60,320,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
 7c5dafa4c8bbcd60,20,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
+f1e0a70c9cb9b79f,8,Capra hircus,DOMESTIC GOAT
+f1e0a70c9cb9b79f,9,Ammotragus lervia,BARBARY SHEEP
+f1e0a70c9cb9b79f,57,Dama dama,FALLOW DEER
+f1e0a70c9cb9b79f,2,Osphranter rufus,RED KANGAROO
+f1e0a70c9cb9b79f,4,Dolichotis patagonum,PATAGONIAN CAVY / MARA
+f1e0a70c9cb9b79f,9,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+f1e0a70c9cb9b79f,0,Cervus canadensis,ELK / WAPITI
+f1e0a70c9cb9b79f,4,Lemur catta,RING-TAILED LEMUR
+f1e0a70c9cb9b79f,2,Taurotragus oryx,COMMON ELAND
+f1e0a70c9cb9b79f,3,Camelus dromedarius,DROMEDARY CAMEL
+f1e0a70c9cb9b79f,18,Cervus elaphus,RED DEER
+f1e0a70c9cb9b79f,9,Boselaphus tragocamelus,NILGAI
+f1e0a70c9cb9b79f,4,Bos grunniens,YAK
+f1e0a70c9cb9b79f,1,Bubalus bubalis,ASIATIC WATER BUFFALO
+f1e0a70c9cb9b79f,2,Hystrix cristata,AFRICAN CRESTED PORCUPINE
+f1e0a70c9cb9b79f,1,Bison bison,AMERICAN BISON
+f1e0a70c9cb9b79f,3,Ateles chamek,BLACK SPIDER MONKEY
+f1e0a70c9cb9b79f,8,Bos taurus,CATTLE / COW / OX
+f1e0a70c9cb9b79f,5,Bos indicus,ZEBU
+f1e0a70c9cb9b79f,1,Choloepus hoffmanni,HOFFMANN'S TWO-TOED SLOTH
+f1e0a70c9cb9b79f,2,Nasuella olivacea,MOUNTAIN COATI
+f1e0a70c9cb9b79f,2,Dromaius novaehollandiae,EMU
+f1e0a70c9cb9b79f,2,Rhea americana,GREATER RHEA / AMERICAN RHEA
+f1e0a70c9cb9b79f,1,Struthio camelus,COMMON OSTRICH
+f1e0a70c9cb9b79f,16,Columba livia domestica,DOMESTIC PIGEON INCLUDING ALL DOMESTIC BREEDS
+f1e0a70c9cb9b79f,3,Anas platyrhynchos domesticus,DOMESTIC DUCK INCLUDING ALL DOMESTIC BREEDS
+f1e0a70c9cb9b79f,2,Cygnus olor,MUTE SWAN
+f1e0a70c9cb9b79f,56,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
+f1e0a70c9cb9b79f,28,Gallus gallus domesticus,DOMESTIC CHICKEN (INCLUDING ALL DOMESTIC BREEDS /
+f1e0a70c9cb9b79f,1,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+f1e0a70c9cb9b79f,1,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
+f1e0a70c9cb9b79f,1,Ara chloropterus,RED-AND-GREEN MACAW / GREEN-WINGED MACAW
+f1e0a70c9cb9b79f,1,Ara macao,SCARLET MACAW
+f1e0a70c9cb9b79f,1,Corvus albus,PIED CROW
+f1e0a70c9cb9b79f,1,Equus quagga X E. asinus,ZEBRA-DONKEY HYBRID / ZEDONK / ZEBRINNY
+f1e0a70c9cb9b79f,4,Pavo cristatus,INDIAN PEAFOWL / COMMON PEAFOWL / PEAHEN /
+f1e0a70c9cb9b79f,3,Meleagris gallopavo domesticus,DOMESTIC TURKEY
+f1e0a70c9cb9b79f,3,Numida meleagris,DOMESTIC GUINEAFOWL / HELMETED GUINEAFOWL /
+f1e0a70c9cb9b79f,4,Bos taurus africanus,ANKOLE-WATUSI CATTLE
+f1e0a70c9cb9b79f,3,Chrysolophus pictus,GOLDEN PHEASANT
 fc2afca099346783,17,Capra hircus,DOMESTIC GOAT
 fc2afca099346783,15,Ammotragus lervia,BARBARY SHEEP
 fc2afca099346783,57,Dama dama,FALLOW DEER
@@ -139955,6 +140067,8 @@ b211354399d8ea58,20,Canis familiaris,DOG PUPPY
 fc1f2bb2ec40ad20,65,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
 2e0c8de8d637c927,55,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
 6a5644366e817c8e,24,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+bf8e0fee6f885d3e,69,Canis familiaris,DOG ADULT
+bf8e0fee6f885d3e,24,Canis familiaris,DOG PUPPY
 e0d919de1be01aa4,79,Canis familiaris,DOG ADULT
 e0d919de1be01aa4,30,Canis familiaris,DOG PUPPY
 27bd692fb99895f1,90,Canis familiaris,DOG ADULT
@@ -158039,6 +158153,67 @@ e33c1ed4d8d99d41,31,Canis lupus familiaris,DOG PUPPY
 14ca9553c86b1709,17,Canis lupus familiaris,DOG PUPPY
 2667ffede8d6b046,35,Canis lupus familiaris,DOG ADULT
 2667ffede8d6b046,34,Canis lupus familiaris,DOG PUPPY
+0e65303fdff54364,2,Dacelo novaeguineae,LAUGHING KOOKABURRA
+0e65303fdff54364,79,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
+0e65303fdff54364,5,Ateles chamek,BLACK SPIDER MONKEY
+0e65303fdff54364,2,Camelus dromedarius,DROMEDARY CAMEL
+0e65303fdff54364,6,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
+0e65303fdff54364,3,Lemur catta,RING-TAILED LEMUR
+0e65303fdff54364,4,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+0e65303fdff54364,2,Saimiri sciureus,COMMON SQUIRREL MONKEY
+0e65303fdff54364,5,Bos indicus,ZEBU
+0e65303fdff54364,5,Osphranter rufus,RED KANGAROO
+0e65303fdff54364,5,Notamacropus agilis,AGILE WALLABY
+0e65303fdff54364,2,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
+0e65303fdff54364,2,Choloepus didactylus,LINNAEUS'S TWO-TOED SLOTH
+0e65303fdff54364,2,Canis lupus,GRAY WOLF / GREY WOLF / TIMBER WOLF
+0e65303fdff54364,4,Vulpes zerda,FENNEC FOX
+0e65303fdff54364,1,Panthera onca,JAGUAR
+0e65303fdff54364,7,Lama glama,LLAMA
+0e65303fdff54364,3,Muntiacus reevesi,REEVE'S MUNTJAC
+0e65303fdff54364,2,Hylobates lar,LAR GIBBON
+0e65303fdff54364,3,Erythrocebus patas,PATAS MONKEY
+0e65303fdff54364,9,Hystrix cristata,AFRICAN CRESTED PORCUPINE
+0e65303fdff54364,1,Lynx rufus,BOBCAT
+0e65303fdff54364,3,Giraffa camelopardalis,GIRAFFE
+0e65303fdff54364,23,Capra hircus,DOMESTIC GOAT
+0e65303fdff54364,1,Caracal caracal,CARACAL
+0e65303fdff54364,1,Papio anubis,OLIVE BABOON
+0e65303fdff54364,3,Panthera leo,LION
+0e65303fdff54364,2,Bos taurus,CATTLE / COW / OX
+0e65303fdff54364,1,Ursus americanus,NORTH AMERICAN BLACK BEAR
+0e65303fdff54364,2,Panthera tigris,TIGER
+0e65303fdff54364,2,Hydrochaeris hydrochaeris,CAPYBARA
+0e65303fdff54364,1,Canis latrans,COYOTE
+0e65303fdff54364,2,Lama pacos,ALPACA
+0e65303fdff54364,6,Cynomys ludovicianus,BLACK-TAILED PRAIRIE DOG
+0e65303fdff54364,1,Leptailurus serval,SERVAL
+0e65303fdff54364,3,Varecia variegata,BLACK-AND-WHITE RUFFED LEMUR
+0e65303fdff54364,2,Crocuta crocuta,SPOTTED HYENA
+0e65303fdff54364,2,Bubalus bubalis,ASIATIC WATER BUFFALO
+0e65303fdff54364,4,Struthio camelus,COMMON OSTRICH
+0e65303fdff54364,4,Dromaius novaehollandiae,EMU
+0e65303fdff54364,1,Casuarius casuarius,SOUTHERN CASSOWARY / DOUBLE-WATTLED CASSOWARY
+0e65303fdff54364,2,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
+0e65303fdff54364,1,Ara militaris,MILITARY MACAW
+0e65303fdff54364,1,"Ara, Anodorhynchus, Primolius, Diopsittaca spp hybrid",MACAW HYBRID
+0e65303fdff54364,2,Bubo bubo,EURASIAN EAGLE-OWL
+0e65303fdff54364,2,Corvus corax,COMMON RAVEN
+0e65303fdff54364,3,Spheniscus demersus,AFRICAN PENGUIN / CAPE PENGUIN
+0e65303fdff54364,10,Nymphicus hollandicus,COCKATIEL
+0e65303fdff54364,4,Bos taurus africanus,ANKOLE-WATUSI CATTLE
+0e65303fdff54364,1,Ramphastos sulfuratus,KEEL-BILLED TOUCAN
+0e65303fdff54364,2,Ara chloropterus,RED-AND-GREEN MACAW / GREEN-WINGED MACAW
+0e65303fdff54364,2,Anas platyrhynchos domesticus,DOMESTIC DUCK INCLUDING ALL DOMESTIC BREEDS
+0e65303fdff54364,1,Odocoileus virginianus,WHITE-TAILED DEER
+0e65303fdff54364,2,Tauraco persa,GUINEA TURACO
+0e65303fdff54364,2,Balearica regulorum,GRAY CROWNED-CRANE / AFRICAN CROWNED-CRANE /
+0e65303fdff54364,3,Anser anser domesticus,DOMESTIC GOOSE
+0e65303fdff54364,1,Arctictis binturong,BINTURONG
+0e65303fdff54364,4,Meleagris gallopavo domesticus,DOMESTIC TURKEY
+0e65303fdff54364,1,Ammotragus lervia,BARBARY SHEEP
+0e65303fdff54364,1,Phacochoerus africanus,WARTHOG
+0e65303fdff54364,77,Cavia porcellus,DOMESTIC GUINEA PIG
 a8873abb30fe9a6b,2,Dacelo novaeguineae,LAUGHING KOOKABURRA
 a8873abb30fe9a6b,79,Melopsittacus undulatus,BUDGERIGAR / BUDGIE / COMMON PARAKEET / SHELL
 a8873abb30fe9a6b,3,Ateles chamek,BLACK SPIDER MONKEY
@@ -188286,6 +188461,8 @@ f66bda3778cd8284,2,Canis lupus familiaris,DOG PUPPY
 5e282cacfc032ed7,1,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
 0d42fb75b0165ec7,2,Oryctolagus cuniculus,EUROPEAN RABBIT
 d451337400446f6a,6,Oryctolagus cuniculus,EUROPEAN RABBIT
+02cf1ce49a0cab4b,37,Canis familiaris,DOG ADULT
+02cf1ce49a0cab4b,17,Canis familiaris,DOG PUPPY
 2a775c3c846892c3,30,Canis familiaris,DOG ADULT
 2a775c3c846892c3,40,Canis familiaris,DOG PUPPY
 617cca4c0c2f5a25,32,Canis familiaris,DOG ADULT
@@ -192209,6 +192386,10 @@ baf4f67578d5572c,22,Canis lupus familiaris,DOG PUPPY
 47fedfeb3758d286,28,Canis lupus familiaris,DOG PUPPY
 a506aa542ed905cc,56,Canis lupus familiaris,DOG ADULT
 a506aa542ed905cc,21,Canis lupus familiaris,DOG PUPPY
+20f7ed48b82655ac,2,Callithrix jacchus,COMMON MARMOSET
+20f7ed48b82655ac,13,Capra hircus,DOMESTIC GOAT
+20f7ed48b82655ac,6,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+20f7ed48b82655ac,2,Osphranter rufus,RED KANGAROO
 7409dcdfc87d6964,2,Callithrix jacchus,COMMON MARMOSET
 7409dcdfc87d6964,16,Capra hircus,DOMESTIC GOAT
 7409dcdfc87d6964,0,Dama dama,FALLOW DEER
@@ -204827,6 +205008,21 @@ f7abcb865f14bb5a,112,Canis lupus familiaris,DOMESTIC DOG
 9ace921e6c0078ea,51,Canis lupus familiaris,DOG PUPPY
 237019a9bb99a515,123,Canis lupus familiaris,DOG ADULT
 237019a9bb99a515,37,Canis lupus familiaris,DOG PUPPY
+f432c5cfe3073eac,7,Panthera onca,JAGUAR
+f432c5cfe3073eac,2,Panthera pardus,LEOPARD
+f432c5cfe3073eac,1,Neofelis nebulosa,CLOUDED LEOPARD
+f432c5cfe3073eac,2,Puma concolor,PUMA / MOUNTAIN LION / COUGAR
+f432c5cfe3073eac,4,Leptailurus serval,SERVAL
+f432c5cfe3073eac,3,Lynx lynx,NORTHERN/EURASIAN LYNX
+f432c5cfe3073eac,6,Leopardus geoffroyi,GEOFFROY'S CAT
+f432c5cfe3073eac,1,Prionailurus viverrinus,FISHING CAT
+f432c5cfe3073eac,7,Panthera tigris,TIGER
+f432c5cfe3073eac,5,Panthera leo,LION
+f432c5cfe3073eac,4,Caracal caracal,CARACAL
+f432c5cfe3073eac,2,Hystrix cristata,AFRICAN CRESTED PORCUPINE
+f432c5cfe3073eac,2,Prionailurus bengalensis,LEOPARD CAT
+f432c5cfe3073eac,8,Felis lybica,AFRICAN WILDCAT
+f432c5cfe3073eac,1,Lynx rufus,BOBCAT
 4ae0ac8906b88e03,7,Panthera onca,JAGUAR
 4ae0ac8906b88e03,2,Panthera pardus,LEOPARD
 4ae0ac8906b88e03,1,Neofelis nebulosa,CLOUDED LEOPARD
@@ -227710,6 +227906,8 @@ ce1d4b532bc83932,17,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 091f332e3ea60922,25,Oryctolagus cuniculus,EUROPEAN RABBIT
 c4bc1300e6536201,4,Oryctolagus cuniculus,EUROPEAN RABBIT
 14ef8b09f1635b78,4,Oryctolagus cuniculus,EUROPEAN RABBIT
+65812ff22a5c83bb,46,Canis familiaris,DOG ADULT
+65812ff22a5c83bb,11,Canis familiaris,DOG PUPPY
 d95b562973ead7f7,45,Canis familiaris,DOG ADULT
 d95b562973ead7f7,25,Canis familiaris,DOG PUPPY
 07d644d9fdf19b79,46,Canis familiaris,DOG ADULT
@@ -254608,6 +254806,21 @@ b9489093a867fb23,9,Canis lupus x c. l. familiaris,WOLF/DOG HYBRID
 06205edde23df0e4,14,Canis lupus,GRAY WOLF / GREY WOLF / TIMBER WOLF
 c555d3d1e01f3d4e,2,Canis lupus familiaris,DOG ADULT
 f95f87bab53ee922,2,Felis silvestris catus,CAT ADULT
+bdd1ca7b9a6cb64a,12,Pteropus mariannus,MARIANAS FLYING FOX / MARIANA FRUIT BAT
+bdd1ca7b9a6cb64a,1,Sus scrofa,WILD BOAR
+bdd1ca7b9a6cb64a,2,Capra hircus,DOMESTIC GOAT
+bdd1ca7b9a6cb64a,1,Rusa marianna,PHILIPPINE DEER
+bdd1ca7b9a6cb64a,1,Cacatua galerita,SULPHUR-CRESTED COCKATOO / GREATER SULPHUR-
+bdd1ca7b9a6cb64a,11,Alopecoenas xanthonurus,WHITE-THROATED GROUND DOVE
+bdd1ca7b9a6cb64a,1,Ara rubrogenys,RED-FRONTED MACAW
+bdd1ca7b9a6cb64a,6,Balearica regulorum,GRAY CROWNED-CRANE / AFRICAN CROWNED-CRANE /
+bdd1ca7b9a6cb64a,4,Pavo cristatus,INDIAN PEAFOWL / COMMON PEAFOWL / PEAHEN /
+bdd1ca7b9a6cb64a,2,Aplonis opaca,MICRONESIAN STARLING
+bdd1ca7b9a6cb64a,1,Gallirallus owstoni,GUAM RAIL
+bdd1ca7b9a6cb64a,3,Dromaius novaehollandiae,EMU
+bdd1ca7b9a6cb64a,2,Cacatua moluccensis,SALMON-CRESTED COCKATOO / MOLUCCAN COCKATOO
+bdd1ca7b9a6cb64a,1,Ara macao,SCARLET MACAW
+bdd1ca7b9a6cb64a,1,Struthio camelus,COMMON OSTRICH
 7b0e60286c228269,14,Pteropus mariannus,MARIANAS FLYING FOX / MARIANA FRUIT BAT
 7b0e60286c228269,1,Sus scrofa,WILD BOAR
 7b0e60286c228269,2,Capra hircus,DOMESTIC GOAT
@@ -288233,6 +288446,13 @@ f8fcaf94e1b70f5f,6,Tursiops truncatus,BOTTLENOSE DOLPHIN
 75983f3dcd78813d,6,Tursiops truncatus,BOTTLENOSE DOLPHIN
 7fd694ddcb8cbec8,13,Tursiops truncatus,BOTTLENOSE DOLPHIN
 71571aaadbe29f9d,6,Tursiops truncatus,BOTTLENOSE DOLPHIN
+a57db563540da360,32,Canis familiaris,DOG ADULT
+a57db563540da360,965,Cavia porcellus,DOMESTIC GUINEA PIG
+a57db563540da360,101,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
+a57db563540da360,167,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+a57db563540da360,383,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+a57db563540da360,0,Bos taurus,CATTLE / COW / OX
+a57db563540da360,5,Capra hircus,DOMESTIC GOAT
 a8eb9b28f5aa8808,34,Canis familiaris,DOG ADULT
 a8eb9b28f5aa8808,743,Cavia porcellus,DOMESTIC GUINEA PIG
 a8eb9b28f5aa8808,177,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
@@ -295496,6 +295716,7 @@ c1bc12f2e2ddd6b2,3,Vulpes macrotis,KIT FOX
 ec1f6f7178d6c9c2,27,Tarandus,CARIBOU
 c7fcac98027b4a1f,27,Tarandus,CARIBOU
 3686f6ba259d8415,25,Tarandus,CARIBOU
+5c1681fc254ff178,16,Gallus gallus domesticus,DOMESTIC CHICKEN (INCLUDING ALL DOMESTIC BREEDS /
 b02463ee6373f0d1,1,Connochaetes taurinus,BRINDLED WILDEBEEST
 f299ab52bf2d37da,1,Struthio camelus,COMMON OSTRICH
 f299ab52bf2d37da,2,Rollulus rouloul,CRESTED PARTRIDGE
@@ -316676,6 +316897,8 @@ c37a25e142a7d4f7,11,Canis lupus familiaris,DOG ADULT
 87e9cca3d38252b2,3,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
 02b1fac66ed47448,7,Canis lupus familiaris,DOG ADULT
 616fef937ac40a69,8,Canis lupus familiaris,DOG ADULT
+ef08c8dfccbf4e2d,10,Canis familiaris,DOG PUPPY
+ef08c8dfccbf4e2d,14,Canis familiaris,DOG ADULT
 ed582d4252f150c2,8,Canis familiaris,DOG PUPPY
 ed582d4252f150c2,14,Canis familiaris,DOG ADULT
 5048aa4f9439d2ed,15,Canis familiaris,DOG ADULT
@@ -316707,6 +316930,8 @@ fa1d7358ca93ef12,10,Atelerix albiventris,HEDGEHOG
 b5bb35c97240b7da,1,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
 2c72ce92bd971e8a,1,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
 2315f853ae600bfb,1,Equus quagga,BURCHELL’S / GRANT’S / CHAPMAN’S / PLAINS ZEBRA
+008637d1459d6de2,3,Lontra canadensis,NORTH AMERICAN RIVER OTTER
+008637d1459d6de2,1,Megascops asio,EASTERN SCREECH-OWL
 83859a32f360122f,6,Aonyx cinereus,ORIENTAL SMALL-CLAWED OTTER
 83859a32f360122f,1,Haliaeetus leucocephalus,BALD EAGLE
 a6cb237660aaa580,3,Lontra canadensis,NORTH AMERICAN RIVER OTTER
@@ -323335,6 +323560,8 @@ b5ff34a582c1fc74,36,Canis lupus familiaris,DOG PUPPY
 64f001f987adf41f,34,Canis lupus familiaris,DOG PUPPY
 ff8101211591e8d3,46,Canis lupus familiaris,DOG ADULT
 ff8101211591e8d3,49,Canis lupus familiaris,DOG PUPPY
+bdc5d7a7560ec65a,26,Canis familiaris,DOG ADULT
+bdc5d7a7560ec65a,16,Canis familiaris,DOG PUPPY
 194ec11971eb34ad,18,Canis familiaris,DOG ADULT
 194ec11971eb34ad,4,Canis familiaris,DOG PUPPY
 5db51410b517b269,18,Canis familiaris,DOG ADULT
@@ -324629,6 +324856,8 @@ f2f8be449f1d8a76,1,Potos flavus,KINKAJOU
 f2f8be449f1d8a76,1,Taurotragus oryx,COMMON ELAND
 f2f8be449f1d8a76,1,Urocyon cinereoargenteus,GRAY FOX / GREY FOX
 bdd29c6240a2e5f2,5,Dolichotis patagonum,PATAGONIAN CAVY / MARA
+52a2332a11581cdc,55,Canis familiaris,DOG ADULT
+52a2332a11581cdc,48,Canis familiaris,DOG PUPPY
 6c6fd55d8adb3421,48,Canis familiaris,DOG ADULT
 6c6fd55d8adb3421,28,Canis familiaris,DOG PUPPY
 ae4d8c23e0d7e9d8,35,Canis familiaris,DOG ADULT
@@ -330969,6 +331198,8 @@ b06b7eebe79021a6,2,Chinchilla brevicaudata,CHINCHILLA
 b06b7eebe79021a6,2,Muscardinus avellanarius,HAZEL DORMOUSE
 b06b7eebe79021a6,4,Oryctolagus cuniculus,EUROPEAN RABBIT
 b06b7eebe79021a6,1,Sus domestica,DOMESTIC PIG
+3b66066edd618ca2,27,Canis familiaris,DOG ADULT
+3b66066edd618ca2,8,Canis familiaris,DOG PUPPY
 c3b6f664f6ae113c,14,Canis familiaris,DOG ADULT
 c3b6f664f6ae113c,2,Canis familiaris,DOG PUPPY
 e71854fce84a971c,12,Canis familiaris,DOG ADULT
@@ -346474,6 +346705,7 @@ b601259b1a430963,1,Lama glama,LLAMA
 b601259b1a430963,1,Lama pacos,ALPACA
 b601259b1a430963,1,Oryctolagus cuniculus,EUROPEAN RABBIT
 b601259b1a430963,24,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+4215ac7466c93840,2,Cavia porcellus,DOMESTIC GUINEA PIG
 f73483c98a88f03f,2,Canis familiaris,DOG ADULT
 f73483c98a88f03f,3,Felis catus,CAT KITTEN
 f73483c98a88f03f,1,Felis catus,CAT ADULT
@@ -444581,6 +444813,8 @@ cb8b115e95497378,6,Panthera tigris,TIGER
 f7aa76031ad50daa,1,Elephas maximus,ASIAN ELEPHANT
 f7aa76031ad50daa,2,Loxodonta africana,AFRICAN ELEPHANT
 f7aa76031ad50daa,5,Panthera tigris,TIGER
+f1a8d8c545485278,26,Tursiops truncatus,BOTTLENOSE DOLPHIN
+f1a8d8c545485278,1,Stenella frontalis,ATLANTIC SPOTTED DOLPHIN
 7cbabda8b18ae849,26,Tursiops truncatus,BOTTLENOSE DOLPHIN
 7cbabda8b18ae849,1,Stenella attenuata,SPOTTED DOLPHIN
 7cbabda8b18ae849,4,Zalophus californianus,CALIFORNIA SEA LION
@@ -449081,6 +449315,21 @@ da4f58bb611add84,5,Canis lupus familiaris,DOG PUPPY
 6d3d32c894a9ff11,4,Canis lupus familiaris,DOG ADULT
 8b51456181ac4679,6,Canis lupus familiaris,DOG ADULT
 8b51456181ac4679,1,Canis lupus familiaris,DOG PUPPY
+447a4b4145560814,11,Tursiops truncatus,BOTTLENOSE DOLPHIN
+447a4b4145560814,9,Zalophus californianus,CALIFORNIA SEA LION
+447a4b4145560814,2,Ara militaris,MILITARY MACAW
+447a4b4145560814,2,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
+447a4b4145560814,1,Anodorhynchus hyacinthinus,HYACINTH MACAW
+447a4b4145560814,1,Ara macao,SCARLET MACAW
+447a4b4145560814,1,Trichoglossus chlorolepidotus,SCALY-BREASTED LORIKEET
+447a4b4145560814,2,Cacatua moluccensis,SALMON-CRESTED COCKATOO / MOLUCCAN COCKATOO
+447a4b4145560814,2,Cacatua alba,WHITE COCKATOO / UMBRELLA COCKATOO
+447a4b4145560814,1,Psittacus erithacus,CONGO AFRICAN GREY PARROT / GRAY PARROT
+447a4b4145560814,1,Trichoglossus weberi,LEAF LORIKEET / FLORES LORIKEET
+447a4b4145560814,3,"Ara, Anodorhynchus, Primolius, Diopsittaca spp hybrid",MACAW HYBRID
+447a4b4145560814,1,Amazona amazonica,ORANGE-WINGED PARROT
+447a4b4145560814,1,Ara ambiguus,GREAT GREEN MACAW / BUFFON'S MACAW
+447a4b4145560814,4,"Trichoglossus, Lorius, Chalcopsitta, Neopsittacus Spp Hybrid",LORIKEET HYBRID / LORY HYBRID
 d60c0f2b6b4b1cce,1,Tursiops truncatus,BOTTLENOSE DOLPHIN
 1bbbb2797c365776,11,Tursiops truncatus,BOTTLENOSE DOLPHIN
 4683fe6e35d70847,10,Tursiops truncatus,BOTTLENOSE DOLPHIN
@@ -480490,6 +480739,8 @@ bbee77ff9060bc96,49,Canis lupus familiaris,DOG PUPPY
 7ba4dd906249ca46,22,Canis lupus familiaris,DOG PUPPY
 fb44000c00f11e6a,157,Canis lupus familiaris,DOG ADULT
 fb44000c00f11e6a,72,Canis lupus familiaris,DOG PUPPY
+e94cf23695bbee39,14,Canis familiaris,DOG ADULT
+e94cf23695bbee39,2,Canis familiaris,DOG PUPPY
 7b50abf826a45245,30,Canis familiaris,DOG ADULT
 7b50abf826a45245,0,Canis familiaris,DOG PUPPY
 d3f1f7094f25366f,54,Canis familiaris,DOG ADULT
@@ -515566,6 +515817,66 @@ fcdb036c5dbaab49,9,Odocoileus virginianus,WHITE-TAILED DEER
 77816b3cf50244a4,6,Odocoileus virginianus,WHITE-TAILED DEER
 6716b3524936bbd2,7,Odocoileus virginianus,WHITE-TAILED DEER
 e784409d46b00376,6,Odocoileus virginianus,WHITE-TAILED DEER
+8d26af408c4d3452,3,Cavia porcellus,DOMESTIC GUINEA PIG
+8d26af408c4d3452,6,Saguinus oedipus,COTTON-TOP TAMARIN
+8d26af408c4d3452,8,Macaca fuscata,JAPANESE MACAQUE / SNOW MACAQUE
+8d26af408c4d3452,11,Capra hircus,DOMESTIC GOAT
+8d26af408c4d3452,2,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+8d26af408c4d3452,6,Canis rufus,RED WOLF
+8d26af408c4d3452,2,Panthera uncia,SNOW LEOPARD
+8d26af408c4d3452,2,Panthera leo,LION
+8d26af408c4d3452,6,Lynx canadensis,CANADIAN LYNX
+8d26af408c4d3452,1,Lynx rufus,BOBCAT
+8d26af408c4d3452,1,Cephalophus monticola,BLUE DUIKER
+8d26af408c4d3452,1,Alces alces,MOOSE
+8d26af408c4d3452,3,Odocoileus virginianus,WHITE-TAILED DEER
+8d26af408c4d3452,2,Bison bison,AMERICAN BISON
+8d26af408c4d3452,3,Lama pacos,ALPACA
+8d26af408c4d3452,1,Ursus americanus,NORTH AMERICAN BLACK BEAR
+8d26af408c4d3452,1,Tolypeutes matacus,SOUTHERN THREE-BANDED ARMADILLO
+8d26af408c4d3452,2,Taxidea taxus,AMERICAN BADGER
+8d26af408c4d3452,2,Mustela nigripes,BLACK-FOOTED FERRET
+8d26af408c4d3452,3,Giraffa camelopardalis,GIRAFFE
+8d26af408c4d3452,2,Lontra canadensis,NORTH AMERICAN RIVER OTTER
+8d26af408c4d3452,2,Ailurus fulgens,RED PANDA
+8d26af408c4d3452,1,Cervus canadensis,ELK / WAPITI
+8d26af408c4d3452,2,Chinchilla lanigera,CHINCHILLA (DOMESTICATED)
+8d26af408c4d3452,5,Gallus gallus domesticus,DOMESTIC CHICKEN (INCLUDING ALL DOMESTIC BREEDS /
+8d26af408c4d3452,2,Oxyura jamaicensis,RUDDY DUCK
+8d26af408c4d3452,1,Columba livia domestica,DOMESTIC PIGEON INCLUDING ALL DOMESTIC BREEDS
+8d26af408c4d3452,13,Spheniscus demersus,AFRICAN PENGUIN / CAPE PENGUIN
+8d26af408c4d3452,2,Dromaius novaehollandiae,EMU
+8d26af408c4d3452,1,Bugeranus carunculatus,WATTLED CRANE
+8d26af408c4d3452,2,Eolophus roseicapilla,GALAH / ROSE-BREASTED COCKATOO / ROSEATE
+8d26af408c4d3452,2,Cygnus buccinator,TRUMPETER SWAN
+8d26af408c4d3452,4,Bubo scandiacus,SNOWY OWL
+8d26af408c4d3452,2,Numida meleagris,DOMESTIC GUINEAFOWL / HELMETED GUINEAFOWL /
+8d26af408c4d3452,1,Anodorhynchus hyacinthinus,HYACINTH MACAW
+8d26af408c4d3452,3,Lophodytes cucullatus,HOODED MERGANSER
+8d26af408c4d3452,6,Aythya americana,REDHEAD
+8d26af408c4d3452,12,Aix sponsa,WOOD DUCK / CAROLINA DUCK
+8d26af408c4d3452,1,Bucephala clangula,COMMON GOLDENEYE
+8d26af408c4d3452,2,Anas acuta,NORTHERN PINTAIL
+8d26af408c4d3452,1,Haliaeetus leucocephalus,BALD EAGLE
+8d26af408c4d3452,2,Grus americana,WHOOPING CRANE
+8d26af408c4d3452,3,Dacelo novaeguineae,LAUGHING KOOKABURRA
+8d26af408c4d3452,1,Athene cunicularia,BURROWING OWL
+8d26af408c4d3452,1,Antigone canadensis,SANDHILL CRANE
+8d26af408c4d3452,11,Pavo cristatus,INDIAN PEAFOWL / COMMON PEAFOWL / PEAHEN /
+8d26af408c4d3452,1,Ara ararauna,BLUE-AND-YELLOW MACAW / BLUE-AND-GOLD MACAW
+8d26af408c4d3452,2,Podargus strigoides,TAWNY FROGMOUTH
+8d26af408c4d3452,1,Corvus brachyrhynchos,AMERICAN CROW
+8d26af408c4d3452,2,Pelecanus erythrorhynchos,AMERICAN WHITE PELICAN
+8d26af408c4d3452,1,Mustela putorius furo,DOMESTIC FERRET
+8d26af408c4d3452,2,Didelphis virginiana,VIRGINIA OPOSSUM
+8d26af408c4d3452,1,Spatula discors,BLUE-WINGED TEAL
+8d26af408c4d3452,2,Hystrix africaeaustralis,CAPE PORCUPINE
+8d26af408c4d3452,2,Bos taurus,CATTLE / COW / OX
+8d26af408c4d3452,1,Echinops telfairi,LESSER MADAGASCAR HEDGEHOG TENREC
+8d26af408c4d3452,1,Himantopus mexicanus,BLACK-NECKED STILT
+8d26af408c4d3452,6,Cynomys ludovicianus,BLACK-TAILED PRAIRIE DOG
+8d26af408c4d3452,1,Mephitis mephitis,STRIPED SKUNK
+8d26af408c4d3452,1,Otocolobus manul,PALLAS'S CAT
 b4ae3d4e92c7525b,3,Cavia porcellus,DOMESTIC GUINEA PIG
 b4ae3d4e92c7525b,5,Saguinus oedipus,COTTON-TOP TAMARIN
 b4ae3d4e92c7525b,7,Macaca fuscata,JAPANESE MACAQUE / SNOW MACAQUE
@@ -562450,6 +562761,8 @@ c2b17ba1468c9e9b,4,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
 19e79d09bfcd42cb,1,Vulpes vulpes,RED FOX (INCLUDES SILVER FOX & CROSS FOX)
 def5329cf1badc19,18,Canis lupus familiaris,DOG ADULT
 def5329cf1badc19,5,Canis lupus familiaris,DOG PUPPY
+b7050e692c440fc5,26,Canis familiaris,DOG ADULT
+b7050e692c440fc5,18,Canis familiaris,DOG PUPPY
 db7847597535602e,28,Canis familiaris,DOG ADULT
 db7847597535602e,14,Canis familiaris,DOG PUPPY
 7e93525e89b354bd,38,Canis familiaris,DOG ADULT
@@ -622335,6 +622648,16 @@ b2c39b46d525bdf4,1,Sapajus appella,BROWN CAPUCHIN / TUFTED CAPUCHIN
 8a52f5cf7595e6ad,1,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
 8a52f5cf7595e6ad,9,Sylvilagus bachmani,BRUSH RABBIT
 435a9daebf52164d,30,Petaurus breviceps,SUGAR GLIDER
+afdbcfde80a2c032,3,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
+afdbcfde80a2c032,2,Capra hircus,DOMESTIC GOAT
+afdbcfde80a2c032,5,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
+afdbcfde80a2c032,1,Echinops telfairi,LESSER MADAGASCAR HEDGEHOG TENREC
+afdbcfde80a2c032,2,Bos taurus,CATTLE / COW / OX
+afdbcfde80a2c032,1,Glaucomys volans,SOUTHERN FLYING SQUIRREL
+afdbcfde80a2c032,1,Megascops asio,EASTERN SCREECH-OWL
+afdbcfde80a2c032,6,Gallus gallus domesticus,DOMESTIC CHICKEN (INCLUDING ALL DOMESTIC BREEDS /
+afdbcfde80a2c032,2,Sus scrofa domestica,DOMESTIC PIG / POTBELLY PIG / MICRO PIG
+afdbcfde80a2c032,1,Marmota monax,GROUNDHOG / WOODCHUCK
 3354b6b9ac1103c2,3,Ovis aries aries,SHEEP INCLUDING ALL DOMESTIC BREEDS
 3354b6b9ac1103c2,3,Capra hircus,DOMESTIC GOAT
 3354b6b9ac1103c2,2,Oryctolagus cuniculus,DOMESTIC RABBIT / EUROPEAN RABBIT
